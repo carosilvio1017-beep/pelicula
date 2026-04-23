@@ -1,0 +1,14 @@
+body {
+    background-color: #990a0a;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h1 {
+    color: bisque;
+}
+
+
+a:hover {
+    color: rgb(195, 12, 162);
+    font-size: 20px;
+    text-decoration: underline;
+}
