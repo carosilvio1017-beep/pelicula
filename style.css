@@ -1,9 +1,11 @@
 body {
-    background-color: #990a0a;
+    background-color: #0a8199;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 h1 {
     color: bisque;
+    font-size: 24px;
+    text-decoration: underline;
 }
 
 
